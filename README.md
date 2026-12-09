@@ -35,3 +35,7 @@ waft drift --repo ~/Projects/remy-ts --show-code
 # Sweep recent fix commits against current HEAD
 waft sweep --since 90d --limit 200 --repo ~/Projects/remy-ts
 ```
+
+## License
+
+[MIT](LICENSE) © Remy, Inc.
